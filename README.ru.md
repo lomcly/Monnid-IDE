@@ -35,9 +35,9 @@
 Скачай архив и контрольную сумму из [Releases](https://github.com/lomcly/Monnid-IDE/releases/latest). Для сборки x86_64 нужны glibc 2.35+ и рабочая среда Wayland или X11.
 
 ```bash
-sha256sum -c Monnid-0.1.3-linux-x86_64.tar.gz.sha256
-tar -xzf Monnid-0.1.3-linux-x86_64.tar.gz
-cd Monnid-0.1.3
+sha256sum -c Monnid-0.1.4-linux-x86_64.tar.gz.sha256
+tar -xzf Monnid-0.1.4-linux-x86_64.tar.gz
+cd Monnid-0.1.4
 ./monnid studio-demo src/main.rs
 ```
 

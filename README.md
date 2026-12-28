@@ -35,9 +35,9 @@
 Download the archive and checksum from [Releases](https://github.com/lomcly/Monnid-IDE/releases/latest). The x86_64 build targets glibc 2.35+ with a Wayland or X11 desktop.
 
 ```bash
-sha256sum -c Monnid-0.1.3-linux-x86_64.tar.gz.sha256
-tar -xzf Monnid-0.1.3-linux-x86_64.tar.gz
-cd Monnid-0.1.3
+sha256sum -c Monnid-0.1.4-linux-x86_64.tar.gz.sha256
+tar -xzf Monnid-0.1.4-linux-x86_64.tar.gz
+cd Monnid-0.1.4
 ./monnid studio-demo src/main.rs
 ```
 
