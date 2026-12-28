@@ -217,13 +217,7 @@ pub fn view(a: &App) -> El<'_> {
                     },
                 ))));
             }
-            if key.modifiers.command()
-                && !key.modifiers.alt()
-                && key
-                    .key
-                    .to_latin(key.physical_key)
-                    .is_some_and(|c| "onswfbzypqjg".contains(c))
-            {
+            if reserved_shortcut(key.key.to_latin(key.physical_key), key.modifiers) {
                 return None;
             }
             Binding::from_key_press(key)
@@ -335,4 +329,30 @@ pub fn view(a: &App) -> El<'_> {
         .width(Fill)
         .style(move |_| surface(p.editor))
         .into()
+}
+
+// The global subscription handles these events. Passing them to the editor
+// as well can replace a selection with the printable part of the shortcut.
+fn reserved_shortcut(key: Option<char>, modifiers: iced::keyboard::Modifiers) -> bool {
+    if modifiers.control() && modifiers.alt() && key == Some('i') {
+        return true;
+    }
+    modifiers.command()
+        && !modifiers.alt()
+        && key.is_some_and(|c| "onswfbzypqjgt,".contains(c) || (c == 'm' && modifiers.shift()))
+}
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use iced::keyboard::Modifiers as M;
+    #[test]
+    fn printable_shortcuts_do_not_reach_the_document() {
+        assert!(reserved_shortcut(Some(','), M::COMMAND));
+        assert!(reserved_shortcut(Some('t'), M::COMMAND));
+        assert!(reserved_shortcut(Some('m'), M::COMMAND | M::SHIFT));
+        assert!(reserved_shortcut(Some('i'), M::CTRL | M::ALT));
+        assert!(!reserved_shortcut(Some(','), M::empty()));
+        assert!(!reserved_shortcut(Some('v'), M::COMMAND));
+        assert!(!reserved_shortcut(Some('a'), M::COMMAND));
+    }
 }
