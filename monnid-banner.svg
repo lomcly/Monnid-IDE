@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
   <defs>
     <radialGradient id="bgGlow" cx="50%" cy="40%" r="55%">
       <stop offset="0%" stop-color="#1E2330" stop-opacity="0.55" />
@@ -44,12 +44,12 @@
   <!-- Typography -->
   <!-- Product Name -->
   <text x="600" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="8" fill="#F4F5F8">
-    MONNID
+    MONNID IDE
   </text>
 
   <!-- Tagline -->
   <text x="600" y="278" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="16" font-weight="400" letter-spacing="0.5" fill="#9DA5B4">
-    Independent desktop environment designed for focus, precision and long sessions.
+    A native Rust editor for Linux. Code intelligence, terminal and optional AI chat.
   </text>
 
   <!-- Spec Pills -->
