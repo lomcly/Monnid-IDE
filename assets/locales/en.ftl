@@ -1,0 +1,123 @@
+app-name = Monnid
+window-title = { $project } — { app-name }
+
+welcome-title = Welcome to { app-name }
+welcome-new-project = Create a project
+welcome-open-project = Open a project
+welcome-open-folder = Open a folder
+welcome-recent = Recent projects
+welcome-no-recent = No recent projects yet
+welcome-skip = Skip setup
+welcome-continue = Continue
+
+settings-title = Settings
+settings-language = Interface language
+settings-theme = Interface theme
+settings-editor-font = Editor font
+settings-font-size = Font size
+settings-reduce-motion = Reduce motion
+
+theme-system = Use system theme
+theme-dark = Dark
+theme-light = Light
+
+action-save = Save
+action-cancel = Cancel
+action-close = Close
+action-retry = Try again
+
+error-open-project = Could not open the project “{ $project }”.
+
+open-files =
+    { $count ->
+        [one] { $count } open file
+       *[other] { $count } open files
+    }
+
+untitled = Untitled
+new-file = New file
+open-file = Open file
+explorer = Explorer
+search = Search project
+search-hint = Text to find
+search-run = Search
+search-note = Case sensitive · up to 200 lines
+find = Find
+replace = Replace
+replace-all = Replace all
+next = Next
+no-results = No matches
+refresh = Refresh
+hide-panel = Toggle sidebar
+wider = Widen sidebar
+narrower = Narrow sidebar
+undo = Undo
+redo = Redo
+save-as = Save as…
+discard = Discard changes
+unsaved = Save changes before closing?
+conflict = The file changed, is read-only or already exists. Use Save as and choose a new name.
+too-large = This preview supports files up to 4 MiB.
+unsupported = Only UTF-8 text files are supported.
+io-error = File error
+working = Working…
+ready = Ready
+commands = Commands
+command-hint = Type a command
+start = Start
+no-folder = Open a folder to explore its files.
+empty-folder = This folder is empty.
+line = Ln
+column = Col
+light = Light
+dark = Dark
+switch-theme = Switch theme
+switch-language = Switch language
+decrease = Decrease font size
+increase = Increase font size
+terminal = Terminal
+terminal-keys = Esc to hide · Ctrl+C to interrupt · Page Up / Down to scroll
+end-terminal = End session
+hide-terminal = Hide terminal
+input-error = Terminal input is unavailable.
+cargo-run = Cargo run
+cargo-check = Cargo check
+cargo-test = Cargo test
+git-status = Git status
+git-diff = Git diff
+new-folder = New folder
+folder-name = Folder name
+create = Create
+go-line = Go to line
+line-number = Line number
+bad-line = Enter a line number within this document.
+open-path = Open by path
+path-hint = File or folder path
+open = Open
+line-ending-error = Mixed or legacy line endings. Convert to LF or CRLF before editing.
+limit-error = The edit exceeds the 4 MiB limit.
+settings-zoom = Interface scale
+zoom-out = Zoom out
+zoom-in = Zoom in
+run-short = Run
+lsp-loading = Indexing…
+lsp-ready = rust-analyzer
+lsp-offline = Language server unavailable
+problems = Problems
+no-problems = No problems found in this file
+chat = AI Chat
+chat-new = New chat
+chat-model = Model name
+chat-intro = Discuss your code
+chat-privacy = Choose a server and enter the installed model name. Enter sends this conversation and any attached selection. Chat has no automatic access to workspace files or the terminal.
+chat-you = You
+chat-copy = Copy
+chat-error = Check the connection and model
+chat-attached = Selection attached
+chat-no-selection = Select up to 16 KiB of code
+chat-limit = Message exceeds 32 KiB
+chat-placeholder = Ask about your code…
+chat-remove = Remove selection
+chat-selection = + Selection
+chat-send = Send
+chat-stop = Stop
