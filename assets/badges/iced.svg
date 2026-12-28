@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="20" role="img" aria-label="Iced 0.14">
+  <linearGradient id="b" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+  <clipPath id="a"><rect width="94" height="20" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#a)">
+    <rect width="38" height="20" fill="#20222B"/>
+    <rect x="38" width="56" height="20" fill="#1C7CD6"/>
+    <rect width="94" height="20" fill="url(#b)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11">
+    <text x="19" y="14">GUI</text>
+    <text x="66" y="14" font-weight="600">Iced 0.14</text>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="20" role="img" aria-label="Rust 2024">
+  <linearGradient id="b" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+  <clipPath id="a"><rect width="102" height="20" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#a)">
+    <rect width="40" height="20" fill="#20222B"/>
+    <rect x="40" width="62" height="20" fill="#E43716"/>
+    <rect width="102" height="20" fill="url(#b)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11">
+    <text x="20" y="14">Rust</text>
+    <text x="71" y="14" font-weight="600">2024</text>
+  </g>
+</svg>
